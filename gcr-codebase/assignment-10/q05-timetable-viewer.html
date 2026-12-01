@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q5 - College Timetable Viewer</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 30px auto; padding: 0 16px; }
+    select { padding: 8px; font-size: 15px; }
+    #classList { list-style: none; padding: 0; margin-top: 14px; }
+    .class-card { border: 1px solid #ddd; border-left: 5px solid #2980b9; border-radius: 6px; padding: 12px; margin-bottom: 10px; }
+    .class-card h2 { margin: 0 0 6px; font-size: 18px; }
+    .class-card p { margin: 3px 0; color: #555; }
+    .message { color: #666; font-style: italic; }
+    .error { color: #c0392b; }
+  </style>
+</head>
+<body>
+  <header><h1>College Timetable</h1></header>
+  <main>
+    <label for="daySelect">Select a day:</label>
+    <select id="daySelect">
+      <option value="Monday">Monday</option>
+      <option value="Tuesday">Tuesday</option>
+      <option value="Wednesday">Wednesday</option>
+      <option value="Thursday">Thursday</option>
+      <option value="Friday">Friday</option>
+      <option value="Saturday">Saturday</option>
+      <option value="Sunday">Sunday</option>
+    </select>
+    <p id="status" aria-live="polite"></p>
+    <ul id="classList"></ul>
+  </main>
+  <script src="q05-timetable-viewer.js"></script>
+</body>
+</html>

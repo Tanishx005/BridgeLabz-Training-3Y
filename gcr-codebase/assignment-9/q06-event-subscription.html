@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q6 - Event Subscription Panel</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 30px auto; padding: 0 16px; }
+    .panel { border: 1px solid #ccc; border-radius: 8px; padding: 16px; }
+    button { padding: 6px 12px; margin: 3px; cursor: pointer; }
+    #topics li { padding: 6px 0; cursor: pointer; }
+    #topics li.subscribed { color: #27ae60; font-weight: bold; }
+    .success { background: #d5f5e3; padding: 8px; border-radius: 4px; margin: 6px 0; }
+  </style>
+</head>
+<body>
+  <header><h1>Event Subscriptions</h1></header>
+  <main>
+    <section class="panel">
+      <p>Notifications: <strong id="status">Disabled</strong></p>
+      <button id="subscribeBtn" type="button">Subscribe</button>
+      <button id="unsubscribeBtn" type="button">Unsubscribe</button>
+
+      <h2>Topics</h2>
+      <form id="topicForm">
+        <input type="text" id="topicInput" placeholder="New topic name">
+        <button type="submit">Add Topic</button>
+      </form>
+      <ul id="topics">
+        <li class="topic">Sports</li>
+        <li class="topic">Technology</li>
+        <li class="topic">Music</li>
+      </ul>
+
+      <div id="messages" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="q06-event-subscription.js"></script>
+</body>
+</html>

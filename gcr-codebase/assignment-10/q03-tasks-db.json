@@ -1,0 +1,11 @@
+{
+  "tasks": [
+    { "id": 1, "title": "Submit monthly report", "priority": "High", "completed": false },
+    { "id": 2, "title": "Update project README", "priority": "Low", "completed": true },
+    { "id": 3, "title": "Review pull requests", "priority": "Medium", "completed": false },
+    { "id": 4, "title": "Fix login bug", "priority": "High", "completed": true },
+    { "id": 5, "title": "Plan team meeting agenda", "priority": "Medium", "completed": false },
+    { "id": 6, "title": "Organise desk files", "priority": "Low", "completed": false },
+    { "id": 7, "title": "Prepare client demo", "priority": "High", "completed": false }
+  ]
+}

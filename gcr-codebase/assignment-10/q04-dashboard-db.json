@@ -1,0 +1,26 @@
+{
+  "users": [
+    { "id": 1, "name": "Aarav Sharma", "email": "aarav@example.com" },
+    { "id": 2, "name": "Meera Iyer", "email": "meera@example.com" },
+    { "id": 3, "name": "Rohan Verma", "email": "rohan@example.com" },
+    { "id": 4, "name": "Kavya Reddy", "email": "kavya@example.com" },
+    { "id": 5, "name": "Imran Ali", "email": "imran@example.com" },
+    { "id": 6, "name": "Sneha Patel", "email": "sneha@example.com" }
+  ],
+  "orders": [
+    { "id": 1, "userId": 1, "total": 120.5, "status": "delivered" },
+    { "id": 2, "userId": 2, "total": 45, "status": "shipped" },
+    { "id": 3, "userId": 3, "total": 310, "status": "pending" },
+    { "id": 4, "userId": 1, "total": 22.99, "status": "delivered" },
+    { "id": 5, "userId": 5, "total": 89.75, "status": "shipped" },
+    { "id": 6, "userId": 6, "total": 58, "status": "pending" }
+  ],
+  "products": [
+    { "id": 1, "name": "Wireless Headphones", "price": 79.99 },
+    { "id": 2, "name": "Smart Watch", "price": 149.5 },
+    { "id": 3, "name": "Travel Backpack", "price": 45 },
+    { "id": 4, "name": "Running Sneakers", "price": 62.25 },
+    { "id": 5, "name": "Desk Lamp", "price": 35 },
+    { "id": 6, "name": "Bluetooth Speaker", "price": 54.9 }
+  ]
+}

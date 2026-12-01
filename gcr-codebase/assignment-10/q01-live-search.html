@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q1 - Real-Time Live Search</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 640px; margin: 30px auto; padding: 0 16px; }
+    #searchInput { width: 100%; padding: 10px; font-size: 16px; box-sizing: border-box; }
+    #loading { color: #2980b9; display: none; margin: 8px 0; }
+    #results { list-style: none; padding: 0; margin-top: 12px; }
+    .product-card { display: flex; align-items: center; gap: 12px; border: 1px solid #ddd; border-radius: 6px; padding: 10px; margin-bottom: 8px; }
+    .product-card img { width: 80px; height: 60px; object-fit: cover; border-radius: 4px; }
+    .product-name { margin: 0; font-size: 16px; }
+    .product-price { margin: 2px 0 0; color: #27ae60; font-weight: bold; }
+    .empty, .error { color: #666; }
+    .error { color: #c0392b; }
+  </style>
+</head>
+<body>
+  <header><h1>Product Search</h1></header>
+  <main>
+    <section class="search-box">
+      <label for="searchInput">Search for a product</label>
+      <input type="search" id="searchInput" placeholder="Type a product name...">
+      <p id="loading" role="status">Loading...</p>
+    </section>
+    <section aria-live="polite">
+      <ul id="results"></ul>
+    </section>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="q01-live-search.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q7 - Search Courses</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 640px; margin: 30px auto; padding: 0 16px; }
+    #search { width: 70%; padding: 8px; }
+    #clearBtn { padding: 8px 12px; }
+    #count { font-weight: bold; color: #2c3e50; }
+    #courses { list-style: none; padding: 0; }
+    .course { border: 1px solid #ddd; border-radius: 6px; padding: 10px; margin: 8px 0; }
+    .course small { color: #666; }
+  </style>
+</head>
+<body>
+  <header><h1>Online Courses</h1></header>
+  <main>
+    <section class="search-bar">
+      <input type="search" id="search" placeholder="Search courses...">
+      <button id="clearBtn" type="button">Clear</button>
+      <p>Matching courses: <span id="count">0</span></p>
+    </section>
+    <ul id="courses">
+      <li class="course"><span class="course-title">JavaScript Basics</span><br><small>Beginner - 8 hours</small></li>
+      <li class="course"><span class="course-title">Advanced jQuery Techniques</span><br><small>Intermediate - 6 hours</small></li>
+      <li class="course"><span class="course-title">Python for Data Science</span><br><small>Intermediate - 12 hours</small></li>
+      <li class="course"><span class="course-title">HTML and CSS Fundamentals</span><br><small>Beginner - 5 hours</small></li>
+      <li class="course"><span class="course-title">Machine Learning Intro</span><br><small>Advanced - 10 hours</small></li>
+      <li class="course"><span class="course-title">Web Design with Figma</span><br><small>Beginner - 4 hours</small></li>
+    </ul>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="q07-search-courses.js"></script>
+</body>
+</html>

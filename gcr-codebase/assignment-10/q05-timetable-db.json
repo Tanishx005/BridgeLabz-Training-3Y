@@ -1,0 +1,13 @@
+{
+  "timetable": [
+    { "id": 1, "day": "Monday", "subject": "Data Structures", "faculty": "Dr. Kapoor", "time": "09:00 - 10:00" },
+    { "id": 2, "day": "Monday", "subject": "Database Systems", "faculty": "Prof. Nair", "time": "11:00 - 12:00" },
+    { "id": 3, "day": "Tuesday", "subject": "Operating Systems", "faculty": "Dr. Singh", "time": "10:00 - 11:00" },
+    { "id": 4, "day": "Tuesday", "subject": "Computer Networks", "faculty": "Prof. Joshi", "time": "14:00 - 15:00" },
+    { "id": 5, "day": "Wednesday", "subject": "Web Development", "faculty": "Ms. Gupta", "time": "09:00 - 11:00" },
+    { "id": 6, "day": "Thursday", "subject": "Software Engineering", "faculty": "Dr. Menon", "time": "13:00 - 14:00" },
+    { "id": 7, "day": "Friday", "subject": "Machine Learning", "faculty": "Prof. Rao", "time": "10:00 - 12:00" },
+    { "id": 8, "day": "Friday", "subject": "Project Lab", "faculty": "Ms. Khan", "time": "14:00 - 16:00" },
+    { "id": 9, "day": "Saturday", "subject": "Technical Seminar", "faculty": "Dr. Kapoor", "time": "10:00 - 11:00" }
+  ]
+}

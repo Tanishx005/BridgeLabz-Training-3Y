@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q4 - Special Offer Banner</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 700px; margin: 30px auto; padding: 0 16px; }
+    .controls button { margin: 4px; padding: 7px 12px; }
+    .banner { padding: 16px; margin: 10px 0; border-radius: 6px; color: #fff; }
+    .banner.b1 { background: #e74c3c; }
+    .banner.b2 { background: #27ae60; }
+    .banner.b3 { background: #2980b9; }
+    .banner .hide-btn { float: right; background: #fff; border: none; padding: 4px 8px; cursor: pointer; }
+    #rotator { position: relative; height: 80px; background: #2c3e50; color: #fff; border-radius: 6px; }
+    #rotator .slide { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 20px; }
+  </style>
+</head>
+<body>
+  <header><h1>Special Offers</h1></header>
+  <main>
+    <section class="controls">
+      <button id="showBtn" type="button">Show Hidden Banners</button>
+      <button id="slideUpBtn" type="button">Slide Up</button>
+      <button id="slideDownBtn" type="button">Slide Down</button>
+      <button id="fadeOutBtn" type="button">Fade Out</button>
+      <button id="fadeInBtn" type="button">Fade In</button>
+    </section>
+
+    <section id="banners">
+      <div class="banner b1"><button class="hide-btn" type="button">Hide</button>Summer Sale: 20% off all tees</div>
+      <div class="banner b2"><button class="hide-btn" type="button">Hide</button>Free shipping on orders over $50</div>
+      <div class="banner b3"><button class="hide-btn" type="button">Hide</button>Join our newsletter for exclusive deals</div>
+    </section>
+
+    <h2>Rotating Promotions</h2>
+    <section id="rotator" aria-live="polite">
+      <div class="slide">Buy one, get one free on snacks</div>
+      <div class="slide">Refer a friend and earn $10</div>
+      <div class="slide">New arrivals every Monday</div>
+    </section>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="q04-special-offer-banner.js"></script>
+</body>
+</html>

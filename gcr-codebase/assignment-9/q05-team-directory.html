@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q5 - Team Members Directory</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 680px; margin: 30px auto; padding: 0 16px; }
+    .dept { border: 1px solid #ccc; border-radius: 6px; padding: 10px 16px; margin-bottom: 16px; }
+    .dept-title { cursor: pointer; margin: 6px 0; color: #2c3e50; }
+    .collapse-btn { margin-bottom: 8px; }
+    .org, .reports { list-style: none; padding-left: 18px; }
+    .manager { cursor: pointer; font-weight: bold; padding: 4px; }
+    .employee { padding: 4px; cursor: default; }
+    .contact { display: none; margin-left: 10px; color: #666; font-size: 13px; }
+    .report-highlight { background: #fdebd0; }
+    .sibling { background: #d6eaf8; }
+    .random-pick { outline: 2px solid #2980b9; }
+    .team-bg { background: #d5f5e3; }
+  </style>
+</head>
+<body>
+  <header><h1>Team Directory</h1></header>
+  <main>
+    <button id="randomBtn" type="button">Select Random Employee</button>
+
+    <section class="dept" id="engineering">
+      <h2 class="dept-title">Engineering</h2>
+      <button class="collapse-btn" type="button">Collapse / Expand</button>
+      <div class="team">
+        <ul class="org">
+          <li class="manager"><span class="name">Asha Rao (Engineering Manager)</span>
+            <ul class="reports">
+              <li class="employee"><span class="name">Rahul Mehta</span><span class="contact">rahul@company.com</span></li>
+              <li class="employee"><span class="name">Priya Nair</span><span class="contact">priya@company.com</span></li>
+              <li class="employee"><span class="name">Arjun Das</span><span class="contact">arjun@company.com</span></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="dept" id="marketing">
+      <h2 class="dept-title">Marketing</h2>
+      <button class="collapse-btn" type="button">Collapse / Expand</button>
+      <div class="team">
+        <ul class="org">
+          <li class="manager"><span class="name">Neha Gupta (Marketing Lead)</span>
+            <ul class="reports">
+              <li class="employee"><span class="name">Vikram Singh</span><span class="contact">vikram@company.com</span></li>
+              <li class="employee"><span class="name">Sara Khan</span><span class="contact">sara@company.com</span></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="q05-team-directory.js"></script>
+</body>
+</html>

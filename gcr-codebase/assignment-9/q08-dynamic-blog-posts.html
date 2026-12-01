@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q8 - Dynamic Blog Posts</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 680px; margin: 30px auto; padding: 0 16px; }
+    .admin { border: 1px solid #ccc; padding: 12px; border-radius: 6px; margin-bottom: 16px; }
+    .admin button, .admin input { margin: 4px; padding: 6px 10px; }
+    .post { border: 1px solid #ddd; border-radius: 6px; padding: 10px 14px; margin: 10px 0; }
+    .post-title { margin: 4px 0; }
+    .tag { display: inline-block; background: #d6eaf8; color: #1b4f72; padding: 2px 8px; border-radius: 10px; font-size: 12px; margin: 0 4px; }
+    .featured-label { color: #b9770e; font-weight: bold; font-size: 13px; }
+    .keyword-hit { background: #fcf3cf; border-color: #f1c40f; }
+  </style>
+</head>
+<body>
+  <header><h1>Blog Admin Panel</h1></header>
+  <main>
+    <section class="admin">
+      <button id="addBtn" type="button">Add New Post</button>
+      <button id="featuredBtn" type="button">Prepend Featured Post</button>
+      <button id="removeBtn" type="button">Remove Last Post</button>
+      <br>
+      <input type="text" id="keyword" placeholder="Enter keyword to highlight">
+    </section>
+
+    <ol id="posts">
+      <li class="post">
+        <h2 class="post-title">Getting Started with jQuery</h2>
+        <p class="post-body">A beginner guide to selecting and animating elements.</p>
+        <button class="tag-btn" type="button">Add Tag</button>
+      </li>
+      <li class="post">
+        <h2 class="post-title">Tips for Responsive Layouts</h2>
+        <p class="post-body">Use flexbox and media queries to adapt your layout.</p>
+        <button class="tag-btn" type="button">Add Tag</button>
+      </li>
+      <li class="post">
+        <h2 class="post-title">Why Semantic HTML Matters</h2>
+        <p class="post-body">Semantic tags improve accessibility and SEO.</p>
+        <button class="tag-btn" type="button">Add Tag</button>
+      </li>
+    </ol>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="q08-dynamic-blog-posts.js"></script>
+</body>
+</html>

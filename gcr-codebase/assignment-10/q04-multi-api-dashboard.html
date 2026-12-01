@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q4 - Multi-API Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 720px; margin: 30px auto; padding: 0 16px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .card { border: 1px solid #ddd; border-radius: 8px; padding: 18px; text-align: center; }
+    .card h2 { font-size: 16px; margin: 0 0 10px; color: #555; }
+    .value { font-size: 32px; font-weight: bold; color: #2c3e50; min-height: 40px; }
+    /* Skeleton placeholder shown while loading */
+    .skeleton { display: block; height: 36px; width: 70%; margin: 0 auto; border-radius: 4px;
+      background: linear-gradient(90deg, #eee 25%, #ddd 50%, #eee 75%); background-size: 200% 100%;
+      animation: shimmer 1.2s infinite; }
+    @keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+    .value.hidden-skeleton { display: block; }
+    #warning { display: none; background: #fdebd0; color: #935116; padding: 10px; border-radius: 6px; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <header><h1>Overview Dashboard</h1></header>
+  <main>
+    <section class="cards">
+      <article class="card">
+        <h2>Total Users</h2>
+        <div class="value" id="usersValue"><span class="skeleton"></span></div>
+      </article>
+      <article class="card">
+        <h2>Total Orders</h2>
+        <div class="value" id="ordersValue"><span class="skeleton"></span></div>
+      </article>
+      <article class="card">
+        <h2>Total Products</h2>
+        <div class="value" id="productsValue"><span class="skeleton"></span></div>
+      </article>
+    </section>
+    <p id="warning" role="alert">Some data could not be loaded.</p>
+  </main>
+  <script src="q04-multi-api-dashboard.js"></script>
+</body>
+</html>

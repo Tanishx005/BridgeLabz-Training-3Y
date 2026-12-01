@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q3 - Task Manager With Filters</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 30px auto; padding: 0 16px; }
+    .toolbar { margin-bottom: 14px; }
+    select { padding: 6px; }
+    #taskList { list-style: none; padding: 0; }
+    .task { display: flex; align-items: center; gap: 10px; border: 1px solid #ddd; border-radius: 6px; padding: 10px; margin-bottom: 8px; }
+    .task.done .task-title { text-decoration: line-through; color: #888; }
+    .priority { font-size: 12px; padding: 2px 8px; border-radius: 10px; color: #fff; }
+    .priority-High { background: #c0392b; }
+    .priority-Medium { background: #e67e22; }
+    .priority-Low { background: #27ae60; }
+    .task-title { flex: 1; }
+    .message { color: #666; }
+    .error { color: #c0392b; }
+  </style>
+</head>
+<body>
+  <header><h1>Task Manager</h1></header>
+  <main>
+    <section class="toolbar">
+      <label for="sortSelect">Show:</label>
+      <select id="sortSelect">
+        <option value="all">All tasks</option>
+        <option value="low">Low Priority</option>
+        <option value="medium">Medium Priority</option>
+        <option value="high">High Priority</option>
+        <option value="completed">Completed</option>
+      </select>
+    </section>
+    <p id="status" class="message" aria-live="polite"></p>
+    <ul id="taskList"></ul>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="q03-task-manager.js"></script>
+</body>
+</html>

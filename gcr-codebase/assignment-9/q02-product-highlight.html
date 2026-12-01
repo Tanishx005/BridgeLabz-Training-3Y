@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q2 - Product Highlight</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    .product-list { display: flex; flex-wrap: wrap; gap: 16px; }
+    .product { width: 200px; padding: 14px; border: 1px solid #ccc; border-radius: 8px; cursor: pointer; position: relative; }
+    .product.highlight { background: #fff3b0; }
+    .product.discounted { border-color: #e67e22; }
+    .product[data-discount="30"] { border: 3px dashed #c0392b; }
+    .product.out-of-stock { opacity: 0.6; }
+    .details { display: none; font-size: 13px; color: #555; }
+    .fav { background: none; border: none; font-size: 22px; cursor: pointer; color: #999; }
+    .fav.selected { color: #e74c3c; }
+    .badge { background: #e67e22; color: #fff; font-size: 11px; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <header><h1>Featured Products</h1></header>
+  <main>
+    <section class="product-list">
+      <article class="product" data-stock="5" data-discount="20">
+        <h2 class="name">Wireless Headphones</h2>
+        <p class="price">$80</p>
+        <p class="details">Noise cancelling, 30h battery life.</p>
+        <button class="fav" type="button" aria-label="Add to favorites">&#9825;</button>
+      </article>
+      <article class="product" data-stock="0" data-discount="0">
+        <h2 class="name">Smart Watch</h2>
+        <p class="price">$150</p>
+        <p class="details">Heart rate monitor, GPS, 7-day battery.</p>
+        <button class="fav" type="button" aria-label="Add to favorites">&#9825;</button>
+      </article>
+      <article class="product" data-stock="12" data-discount="0">
+        <h2 class="name">Travel Backpack</h2>
+        <p class="price">$45</p>
+        <p class="details">Water resistant, 25L, laptop sleeve.</p>
+        <button class="fav" type="button" aria-label="Add to favorites">&#9825;</button>
+      </article>
+      <article class="product" data-stock="3" data-discount="30">
+        <h2 class="name">Running Sneakers</h2>
+        <p class="price">$60</p>
+        <p class="details">Lightweight mesh upper, cushioned sole.</p>
+        <button class="fav" type="button" aria-label="Add to favorites">&#9825;</button>
+      </article>
+      <article class="product" data-stock="0" data-discount="15">
+        <h2 class="name">Desk Lamp</h2>
+        <p class="price">$35</p>
+        <p class="details">LED, dimmable, USB charging port.</p>
+        <button class="fav" type="button" aria-label="Add to favorites">&#9825;</button>
+      </article>
+    </section>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="q02-product-highlight.js"></script>
+</body>
+</html>

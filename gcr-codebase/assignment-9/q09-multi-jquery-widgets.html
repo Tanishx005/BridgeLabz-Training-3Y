@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q9 - Multi-jQuery Widgets</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    .dashboard { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .widget { border: 2px solid #ddd; border-radius: 8px; padding: 14px; cursor: pointer; }
+    .widget.active-widget { border-color: #2980b9; background: #ebf5fb; }
+    #carousel { position: relative; height: 120px; background: #f4f6f7; border-radius: 6px; }
+    #carousel .slide { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+    .tooltip { position: absolute; background: #222; color: #fff; padding: 4px 8px; border-radius: 4px; font-size: 12px; z-index: 10; pointer-events: none; }
+    #modalOverlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.4); }
+    #modal { display: none; position: fixed; top: 25%; left: 50%; transform: translateX(-50%); background: #fff; padding: 20px; width: 320px; border-radius: 8px; }
+    button { padding: 6px 12px; margin: 4px 0; }
+  </style>
+</head>
+<body>
+  <header><h1>Dashboard</h1></header>
+  <main class="dashboard">
+    <!-- Version 1 widget: carousel -->
+    <section class="widget" id="widgetCarousel">
+      <h2>Sales Highlights (jQuery 1.12.4)</h2>
+      <div id="carousel">
+        <div class="slide">Revenue up 12% this month</div>
+        <div class="slide">New customers: 340</div>
+        <div class="slide">Top product: Wireless Headphones</div>
+      </div>
+      <button id="nextSlide" type="button">Next Slide</button>
+    </section>
+
+    <!-- Version 2 widget: notifications modal -->
+    <section class="widget" id="widgetNotify">
+      <h2>Notifications (jQuery 3.7.1)</h2>
+      <p>You have 3 unread messages.</p>
+      <button id="notifyBtn" type="button">Open Notifications</button>
+      <p>
+        <span data-tip="Shows your latest alerts">Hover for tip (Alerts)</span> |
+        <span data-tip="Reports are updated hourly">Hover for tip (Reports)</span>
+      </p>
+    </section>
+
+    <section class="widget" id="widgetTasks">
+      <h2>Tasks</h2>
+      <p>Review the Q3 report and approve pending orders.</p>
+    </section>
+  </main>
+
+  <div id="modalOverlay"></div>
+  <div id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h2 id="modalTitle">Notifications</h2>
+    <ul>
+      <li>Order #1042 shipped</li>
+      <li>New review on Wireless Headphones</li>
+      <li>Password changed successfully</li>
+    </ul>
+    <button id="closeModal" type="button">Close</button>
+  </div>
+
+  <!-- Load jQuery 1.12.4 first, then release it with noConflict(true) so the second version can load cleanly -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+  <script>var jq1 = jQuery.noConflict(true);</script>
+
+  <!-- Load jQuery 3.7.1 and release it into its own variable -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script>var jq2 = jQuery.noConflict(true);</script>
+
+  <script src="q09-multi-jquery-widgets.js"></script>
+</body>
+</html>
